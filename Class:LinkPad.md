@@ -1,1 +1,2 @@
-# LinkPad LinkPad.New(RangeReference:rangeReference
+# Function
+> ## LinkPad LinkPad.New(RangeReference rangeReference, string groupNameWaitForPlayerToEnter)
