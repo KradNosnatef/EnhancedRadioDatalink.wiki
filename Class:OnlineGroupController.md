@@ -1,14 +1,14 @@
-# General Function
-## New
-> onlineGroupController = OnlineGroupController.New(onlineGroup)
-> > 用于创建一个在链群组控制器实例
-> + 返回
->    + OnlineGroupController onlineGroupController
->        > 创建的在链群组控制器实例
-> + 参数定义
->    + [Group](https://wiki.hoggitworld.com/view/DCS_Class_Group) onlineGroup
->        > 希望在其上创建在链群组控制器的群组对象
-# Init Function
+# General Function<br>
+## New<br>
+> onlineGroupController = OnlineGroupController.New(onlineGroup)<br>
+> > 用于创建一个在链群组控制器实例<br>
+> + 返回<br>
+>    + OnlineGroupController onlineGroupController<br>
+>        > 创建的在链群组控制器实例<br>
+> + 参数定义<br>
+>    + [Group](https://wiki.hoggitworld.com/view/DCS_Class_Group) onlineGroup<br>
+>        > 希望在其上创建在链群组控制器的群组对象<br>
+# Init Function<br>
 ## initAreaRecon 区域侦查<br>
 > onlineGroupController.public:initAreaRecon(reconCapability)<br>
 > > 声明组群有区域侦查能力<br>
