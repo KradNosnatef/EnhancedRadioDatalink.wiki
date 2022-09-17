@@ -43,6 +43,17 @@
 >        > + altitude = mist.utils.feetToMeters(30000)<br>
 >        > + altitudeEnabled = true<br>
 >        > 这几个字段可以填写，等于号右边是缺省值<br>
+## initArtilleryShelling 炮击（地面单位或舰船使用）<br>
+> onlineGroupController.public:initArtilleryShelling(shellingParams)<br>
+> > 声明组群可以进行炮击，这个能力的声明依赖于组群是具有炮击能力的地面群组或舰队群组<br>
+> + 命令行为说明<br>
+>    + 当数据链控制者下达这一能力对应的指令时，群组会试图向下达命令时刻的SPI位置进行一轮炮击（意即：不能攻击动目标）<br>
+> + 参数定义<br>
+>    + (Optional) table shellingParams<br>
+>        > 点击[这里](https://wiki.hoggitworld.com/view/DCS_task_fireAtPoint)查看此table的字段定义，本参数只保留了<br>
+>        > + weaponType = nil<br>
+>        > + expendQty = 1<br>
+>        > 这几个字段可以填写，等于号右边是缺省值<br>
 ## initSearchAndHunting 近距离搜索和猎歼<br>
 > onlineGroupController.public:initSearchAndHunting(zoneRadius)<br>
 > > 声明组群可以进行近距离搜索和猎歼，这个能力的声明依赖于群组的任务主类型是“近距离空中支援”，此外，如果不想让群组无视指挥自行作战的话，编辑器创建群组、设置任务主类型后应该在航路点动作列表里删除系统自动填入的“近距离空中支援”这一航路点动作，这一能力的行使对群组的感知能力有要求，例如：不具备对地光电观察设备的组群可能会因找不到任何目标而无法进攻<br>
